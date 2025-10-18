@@ -1,0 +1,15 @@
+C:\Users\SH\RiderProjects\TravelAgency-Backend\SharedKernal\bin\Debug\net8.0\SharedKernal.deps.json
+C:\Users\SH\RiderProjects\TravelAgency-Backend\SharedKernal\bin\Debug\net8.0\SharedKernal.runtimeconfig.json
+C:\Users\SH\RiderProjects\TravelAgency-Backend\SharedKernal\bin\Debug\net8.0\SharedKernal.dll
+C:\Users\SH\RiderProjects\TravelAgency-Backend\SharedKernal\bin\Debug\net8.0\SharedKernal.pdb
+C:\Users\SH\RiderProjects\TravelAgency-Backend\SharedKernal\obj\Debug\net8.0\SharedKernal.csproj.AssemblyReference.cache
+C:\Users\SH\RiderProjects\TravelAgency-Backend\SharedKernal\obj\Debug\net8.0\SharedKernal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SH\RiderProjects\TravelAgency-Backend\SharedKernal\obj\Debug\net8.0\SharedKernal.AssemblyInfoInputs.cache
+C:\Users\SH\RiderProjects\TravelAgency-Backend\SharedKernal\obj\Debug\net8.0\SharedKernal.AssemblyInfo.cs
+C:\Users\SH\RiderProjects\TravelAgency-Backend\SharedKernal\obj\Debug\net8.0\SharedKernal.csproj.CoreCompileInputs.cache
+C:\Users\SH\RiderProjects\TravelAgency-Backend\SharedKernal\obj\Debug\net8.0\SharedKernal.sourcelink.json
+C:\Users\SH\RiderProjects\TravelAgency-Backend\SharedKernal\obj\Debug\net8.0\SharedKernal.dll
+C:\Users\SH\RiderProjects\TravelAgency-Backend\SharedKernal\obj\Debug\net8.0\refint\SharedKernal.dll
+C:\Users\SH\RiderProjects\TravelAgency-Backend\SharedKernal\obj\Debug\net8.0\SharedKernal.pdb
+C:\Users\SH\RiderProjects\TravelAgency-Backend\SharedKernal\obj\Debug\net8.0\SharedKernal.genruntimeconfig.cache
+C:\Users\SH\RiderProjects\TravelAgency-Backend\SharedKernal\obj\Debug\net8.0\ref\SharedKernal.dll

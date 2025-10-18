@@ -1,0 +1,19 @@
+{
+  "Version": 1,
+  "Hash": "/n/x0OEKIds55XAH8N5FIsfzgPTTbxq0LuepNke/htg=",
+  "Source": "Web.Api",
+  "BasePath": "_content/Web.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Web.Api\\wwwroot",
+      "Source": "Web.Api",
+      "ContentRoot": "C:\\Users\\SH\\RiderProjects\\TravelAgency-Backend\\Web.Api\\wwwroot\\",
+      "BasePath": "_content/Web.Api",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": []
+}
